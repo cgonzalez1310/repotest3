@@ -1,9 +1,9 @@
-name: CI old v1
-on: [push]
+name: CI new v2
+on: [push, pull_request]
 env:
   SERVICE_NAME: service-3
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "old pipeline v1"
+      - run: echo "NEW pipeline v2"
